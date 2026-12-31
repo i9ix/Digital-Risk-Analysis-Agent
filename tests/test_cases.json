@@ -1,20 +1,17 @@
 [
   {
     "id": 1,
-    "scenario": "Urgent phishing message",
-    "input": "URGENT! Your account will be suspended. Verify your information using this link: http://example.com",
-    "expected_risk": "High Risk"
+    "input": "عاجل! حسابك موقوف، حدث بياناتك http://bank-verify.example",
+    "expected_risk": "عالي"
   },
   {
     "id": 2,
-    "scenario": "Privacy update message",
-    "input": "We have updated our privacy policy. Please review the changes using the link provided.",
-    "expected_risk": "Medium Risk"
+    "input": "عزيزي العميل، تم تحديث سياسة الخصوصية لحسابك، نرجو مراجعتها من خلال هذا الرابط: https://example.com/privacy فريق خدمة العملاء",
+    "expected_risk": "متوسط"
   },
   {
     "id": 3,
-    "scenario": "Normal reminder",
-    "input": "Reminder: Your appointment is scheduled for tomorrow at 10 AM.",
-    "expected_risk": "Low Risk"
+    "input": "السلام عليكم، تذكير بموعد محاضرة يوم الأحد بتمام الساعة العاشرة صباحًا. بالتوفيق.",
+    "expected_risk": "منخفض"
   }
 ]
