@@ -1,102 +1,58 @@
-Digital Risk Analysis Agent
+# Digital Risk Analysis Agent
 
-AI-Powered Phishing and Digital Risk Detection
+**AI-powered phishing and digital risk detection for Arabic messages and URLs.**
 
-Overview
+## Overview
+Phishing and online fraud are hard to spot, and manual analysis takes time and security knowledge. This agent analyzes a message or URL, assesses its risk, explains the evidence and recommends what to do.
 
-Digital Risk Analysis Agent is an AI-powered cybersecurity tool designed to analyze suspicious messages and URLs, detect potential phishing and social engineering indicators, assess digital risks, and provide security recommendations.
+## Tech Stack
+- Python
+- [Ollama](https://ollama.com) with the `aya` model (runs locally)
+- Regex-based security rules
 
-The project aims to help users distinguish between legitimate and potentially malicious content through automated analysis.
+## How to Run
+Install Python and Ollama, then download this repository and run:
 
-Problem Statement
+```bash
+ollama pull aya
+pip install -r requirements.txt
+python main.py
+```
 
-The increasing number of phishing and online fraud attempts makes it difficult for users to distinguish legitimate messages from malicious ones.
+## Workflow
+1. The user submits a message or URL.
+2. Regex rules flag suspicious patterns.
+3. The AI model analyzes the content.
+4. A structured report is generated.
+5. The user reviews it and makes the final decision.
 
-Manual analysis also requires time, attention, and cybersecurity knowledge.
+## Risk Classification
+| Level | Description |
+|---|---|
+| High | Serious or multiple suspicious indicators |
+| Medium | Some indicators that need verification |
+| Low | No significant indicators |
 
-Proposed Solution
+## Example Test Cases
+| Input | Result |
+|---|---|
+| Urgent message with an insecure URL | High |
+| Privacy update with a link, no explicit data request | Medium |
+| Normal reminder, no links or data requests | Low |
 
-This project introduces an AI-powered agent that analyzes user-provided messages and URLs using artificial intelligence and security-based rules.
+## Security and Limitations
+- Remove sensitive information before submitting.
+- The tool does not open links, reply to messages or delete content.
+- AI results may be wrong and are not a definitive security verdict.
+- Tested on a small set of scenarios only.
 
-The agent provides:
+## Future Improvements
+- Expand the test dataset and improve accuracy.
+- Add URL reputation checking.
+- Build a user-friendly interface.
+- Support more languages.
 
-* Risk level classification.
-* Detection of suspicious indicators.
-* Evidence-based analysis.
-* Security recommendations.
+## Author
+Wasayf Alharbi
 
-Key Features
-
-* Suspicious message analysis.
-* Phishing indicator detection.
-* Social engineering and urgency detection.
-* Risk assessment.
-* Automated security reports.
-* Human review and final decision.
-
-Workflow
-
-1. User submits a message or URL.
-2. The system processes the input.
-3. AI analyzes suspicious indicators.
-4. The system assesses the risk level.
-5. A structured security report is generated.
-6. The user reviews the results and makes the final decision.
-
-Risk Classification
-
-Risk Level	Description
-High Risk	Multiple or serious suspicious indicators detected.
-Medium Risk	Some suspicious indicators require further verification.
-Low Risk	No significant suspicious indicators detected.
-
-Example Test Cases
-
-Input	Expected Result
-Urgent message containing an insecure URL	High Risk
-Privacy update message containing a link without an explicit data request	Medium Risk
-Normal reminder without suspicious links or sensitive data requests	Low Risk
-
-AI Analysis Prompt
-
-The AI agent is instructed to:
-
-* Analyze submitted messages and URLs.
-* Identify phishing and fraud indicators.
-* Detect psychological manipulation and impersonation.
-* Explain the evidence behind its assessment.
-* Provide clear security recommendations.
-
-Security and Limitations
-
-* Sensitive information should be removed before submitting content.
-* The tool does not automatically open suspicious links.
-* The tool does not reply to messages or delete content.
-* User review is required before taking action.
-* AI-generated results may contain errors and should not be treated as a definitive security verdict.
-
-Testing and Evaluation
-
-The project is evaluated using different message scenarios to assess:
-
-* Classification accuracy.
-* Quality of detected indicators.
-* Relevance of recommendations.
-* Analysis time.
-
-Future Improvements
-
-* Expand the test dataset.
-* Improve risk assessment accuracy.
-* Add URL reputation checking through trusted security services.
-* Develop a user-friendly interface.
-* Add support for more languages.
-
-
-Project Author
-
-* Wasayf Alharbi
-
-Disclaimer
-
-* This project is developed for educational and cybersecurity awareness purposes. It is an assistance tool and does not replace professional security analysis or human judgment.
+*Developed for educational and cybersecurity awareness purposes.*
