@@ -95,8 +95,8 @@ Future Improvements
 
 Project Author
 
-Wasayf Alharbi
+* Wasayf Alharbi
 
 Disclaimer
 
-This project is developed for educational and cybersecurity awareness purposes. It is an assistance tool and does not replace professional security analysis or human judgment.
+* This project is developed for educational and cybersecurity awareness purposes. It is an assistance tool and does not replace professional security analysis or human judgment.
