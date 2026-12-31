@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "scenario": "Urgent phishing message",
+    "input": "URGENT! Your account will be suspended. Verify your information using this link: http://example.com",
+    "expected_risk": "High Risk"
+  },
+  {
+    "id": 2,
+    "scenario": "Privacy update message",
+    "input": "We have updated our privacy policy. Please review the changes using the link provided.",
+    "expected_risk": "Medium Risk"
+  },
+  {
+    "id": 3,
+    "scenario": "Normal reminder",
+    "input": "Reminder: Your appointment is scheduled for tomorrow at 10 AM.",
+    "expected_risk": "Low Risk"
+  }
+]
