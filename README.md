@@ -56,3 +56,8 @@ python main.py
 Wasayf Alharbi
 
 *Developed for educational and cybersecurity awareness purposes.*
+
+## Screenshots
+![High risk](screenshots/High%20risk.jpeg)
+![Medium risk](screenshots/Medium%20risk.jpeg)
+![Low risk](screenshots/Low%20risk.jpeg)
